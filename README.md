@@ -1,33 +1,59 @@
-# Olist Brazilian E-Commerce - Exploratory Data Analysis
+# 🛒 Olist Brazilian E-Commerce — Exploratory Data Analysis
 
-## Overview
-Exploratory data analysis on 100,000+ real orders from Olist,
-a Brazilian e-commerce platform. Analyzed 8 datasets to answer
-5 key business questions using Python.
+Exploratory data analysis on 100,000+ real orders from **Olist**, a Brazilian e-commerce platform — investigating delivery performance, revenue distribution, payment behavior, and seller performance across 8 linked datasets.
 
-## Dataset
-Source: [Kaggle - Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+---
 
-8 CSV files covering orders, customers, products, sellers, payments and reviews.
+## 📌 Overview
 
-## Business Questions Answered
+This project analyzes 8 relational datasets from Olist's public order data to answer 5 concrete business questions about what drives customer satisfaction and revenue on the platform. The analysis is done end-to-end in Python, from raw CSV ingestion through cleaning, merging, and visualization.
+
+## 🛠️ Tools & Libraries
+
+| Category | Tools |
+|---|---|
+| Language | Python |
+| Data Manipulation | Pandas |
+| Visualization | Matplotlib |
+
+## 📂 Dataset
+
+- **Source:** Kaggle — Brazilian E-Commerce Public Dataset (Olist)
+- **Size:** 100,000+ orders across 8 CSV files
+- **Coverage:** Orders, customers, products, sellers, payments, and reviews
+
+## ❓ Business Questions Answered
+
 | # | Question |
 |---|---|
 | Q1 | Does late delivery hurt review scores? |
-| Q2 | Which states generate most revenue & have longest delivery times? |
-| Q3 | Which product categories earn most & get worst reviews? |
+| Q2 | Which states generate the most revenue & have the longest delivery times? |
+| Q3 | Which product categories earn the most & get the worst reviews? |
 | Q4 | Which payment methods are most popular? |
-| Q5 | Who are the top 10 sellers by revenue & how are they rated? |
+| Q5 | Who are the top 10 sellers by revenue, and how are they rated? |
 
-## Key Findings
-- Late deliveries scored significantly lower in reviews (~2.5) vs on-time (~4.2)
-- SP (São Paulo) dominates revenue across all states
-- Credit card is the most used payment method (~74%)
-- Top revenue categories don't always have the best review scores
+## 🔍 Key Findings
 
-## Tools & Libraries
-- Python
-- Pandas
-- Matplotlib
+- **Late deliveries score significantly lower** in reviews (~2.5) compared to on-time orders (~4.2)
+- **São Paulo (SP) dominates revenue** across all states
+- **Credit card is the dominant payment method**, used in ~74% of orders
+- **Top revenue categories don't always have the best review scores** — revenue and satisfaction aren't directly correlated
 
-## Project Structure
+## 📁 Repository Structure
+
+```
+├── data/                # Raw Olist datasets (CSV)
+├── charts/              # Generated visualizations
+├── olist_eda.py         # Main analysis script
+└── README.md
+```
+
+## 🚀 How to Run
+
+1. Clone the repo
+2. Ensure the datasets are in the `data/` folder
+3. Run `olist_eda.py` to reproduce the cleaning, merging, and visualization steps
+
+---
+
+*Part of independent data analytics practice — see [my portfolio](https://fizzah-amir14.github.io/Portfolio/) for more.*
