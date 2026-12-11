@@ -1,0 +1,6 @@
+# Raw Kaggle data: download it instead of committing ~120 MB of CSVs (see README)
+data/*.csv
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/

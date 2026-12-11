@@ -42,7 +42,7 @@ This project analyzes 8 relational datasets from Olist's public order data to an
 ## 📁 Repository Structure
 
 ```
-├── data/                # Raw Olist datasets (CSV)
+├── data/                # Raw Olist CSVs (download from Kaggle; not committed)
 ├── charts/              # Generated visualizations
 ├── olist_eda.py         # Main analysis script
 └── README.md
@@ -50,9 +50,9 @@ This project analyzes 8 relational datasets from Olist's public order data to an
 
 ## 🚀 How to Run
 
-1. Clone the repo
-2. Ensure the datasets are in the `data/` folder
-3. Run `olist_eda.py` to reproduce the cleaning, merging, and visualization steps
+1. Clone the repo and install the libraries: `pip install pandas matplotlib`
+2. Download the [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle and unzip the 9 CSV files into `data/`
+3. Run `python olist_eda.py` to reproduce the cleaning, merging, and visualization steps
 
 ---
 
